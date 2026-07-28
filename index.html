@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="studio-container">
+        <div class="studio-header">
+            <h1>🎮 TETRIS STUDIO</h1>
+            <div class="game-controls">
+                <button id="startBtn">START GAME</button>
+                <button id="pauseBtn">PAUSE</button>
+                <button id="resetBtn">RESET</button>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <div class="side-panel">
+                <div class="score-board">
+                    <h2>SCORE</h2>
+                    <div id="score">0</div>
+                </div>
+                <div class="level-board">
+                    <h2>LEVEL</h2>
+                    <div id="level">1</div>
+                </div>
+                <div class="lines-board">
+                    <h2>LINES</h2>
+                    <div id="lines">0</div>
+                </div>
+                <div class="next-piece">
+                    <h2>NEXT</h2>
+                    <canvas id="nextCanvas" width="80" height="80"></canvas>
+                </div>
+            </div>
+            
+            <div class="game-board-container">
+                <canvas id="gameCanvas" width="300" height="600"></canvas>
+            </div>
+            
+            <div class="side-panel">
+                <div class="instructions">
+                    <h2>CONTROLS</h2>
+                    <p><strong>←→</strong> Move</p>
+                    <p><strong>↓</strong> Soft Drop</p>
+                    <p><strong>↑</strong> Rotate</p>
+                    <p><strong>Space</strong> Hard Drop</p>
+                    <p><strong>P</strong> Pause</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-over-modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
